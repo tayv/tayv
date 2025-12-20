@@ -6,15 +6,14 @@ I'm a Product/UX Designer with experience making complex SAAS and enterprise pro
 
 <details>
   <summary>🖌️ <strong>Homebase</strong> </summary>
-  <br>
-  > See it live at [taylorv.com](http://www.taylorv.com/) or the [repo](https://github.com/tayv/homebase)
+
+> See it live at [taylorv.com](http://www.taylorv.com/) or the [repo](https://github.com/tayv/homebase)
 
   A single page Astro app to highlight past design work.
 </details>
 
 <details>
   <summary>🚗 <strong>Parkadoo</strong> </summary>
-  <br>
 
 ## What is parkadoo?
 This was an experimental project to help people understand Edmonton parking laws better and create a letter that can help with the appeal process. There are three letter types plus the ability to proactively avoid parking tickets:
