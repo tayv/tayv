@@ -1,21 +1,20 @@
 ### Hello 👋
 
-I'm a Product/UX Designer with experience making SAAS and enterprise security products easier to use. This is the place to view some of my coding projects. Professional design portfolio available upon [request](mailto:tjvander@ualberta.ca).
-
-#### 🔧 Things I'm working on:
-
-- Project Bubblegum. A design system and project template built with Nextjs (App Router), Typescript, and Tailwind CSS. Focused on simple and usable form components and UI patterns.
-  - [Bubblegum UI Documentation](https://bubblegumui.vercel.app/)   
-  - [Project Bubblegum Template Repo](https://github.com/tayv/Project-Bubblegum)
+I'm a Product/UX Designer with experience making complex SAAS and enterprise products easier to use. This is the place to view some of my personal coding projects. 
 
 ### Past projects:
 
 <details>
+  <summary>🖌️ <strong>Homebase</strong> </summary>
+  <br>
+  > See it live at [taylorv.com](http://www.taylorv.com/) or the [repo](https://github.com/tayv/homebase)
+
+  A single page Astro app to highlight past design work.
+</details>
+
+<details>
   <summary>🚗 <strong>Parkadoo</strong> </summary>
   <br>
-  
-  > See it in action at [parkadoo.com](https://parkadoo.com) or [parkadoo.netlify.app](parkadoo.netlify.app/)
-
 
 ## What is parkadoo?
 This was an experimental project to help people understand Edmonton parking laws better and create a letter that can help with the appeal process. There are three letter types plus the ability to proactively avoid parking tickets:
@@ -130,4 +129,13 @@ https://user-images.githubusercontent.com/48400779/174938723-ad73c9c8-f893-4e85-
 
 <br>
   
+</details>
+
+<details>
+  <summary>🫧 <strong>Bubblegum template library</strong> </summary>
+  <br>
+  A pre-AI personal learning project built with Nextjs (App Router), Typescript, and Tailwind CSS. Focused on creating a Markdown to PDF generator based on reusable form components and page templates. 
+  - [Bubblegum UI Documentation](https://bubblegumui.vercel.app/)   
+  - [Project Bubblegum Template Repo](https://github.com/tayv/Project-Bubblegum)
+
 </details>
