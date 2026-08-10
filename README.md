@@ -1,6 +1,6 @@
 ### Hello 👋
 
-I'm a Product/UX Designer with experience making complex SAAS and enterprise products easier to use. This is the place to view some of my personal coding projects. 
+I'm a Product/UX Designer with experience making complex SaaS and enterprise products easier to use. This is the place to view some of my personal coding projects. 
 
 ### Past projects:
 
